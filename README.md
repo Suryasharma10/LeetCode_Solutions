@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0175-combine-two-tables](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0175-combine-two-tables) |
+| [2356-number-of-unique-subjects-taught-by-each-teacher](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/2356-number-of-unique-subjects-taught-by-each-teacher) |
 ## Hash Table
 |  |
 | ------- |
