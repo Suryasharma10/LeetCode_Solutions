@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0561-array-partition](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0561-array-partition) |
 | [0575-distribute-candies](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0575-distribute-candies) |
+| [0804-unique-morse-code-words](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0804-unique-morse-code-words) |
 | [1122-relative-sort-array](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1232-check-if-it-is-a-straight-line](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/1232-check-if-it-is-a-straight-line) |
@@ -104,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0349-intersection-of-two-arrays) |
 | [0567-permutation-in-string](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0567-permutation-in-string) |
 | [0575-distribute-candies](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0575-distribute-candies) |
+| [0804-unique-morse-code-words](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0804-unique-morse-code-words) |
 | [1122-relative-sort-array](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/1122-relative-sort-array) |
 | [1207-unique-number-of-occurrences](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0049-group-anagrams) |
 | [0392-is-subsequence](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0392-is-subsequence) |
 | [0567-permutation-in-string](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0567-permutation-in-string) |
+| [0804-unique-morse-code-words](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0804-unique-morse-code-words) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/1021-remove-outermost-parentheses) |
 | [1374-generate-a-string-with-characters-that-have-odd-counts](https://github.com/Suryasharma10/LeetCode_Solutions/tree/master/1374-generate-a-string-with-characters-that-have-odd-counts) |
